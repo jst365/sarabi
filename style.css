@@ -1,0 +1,175 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background-color: #111;
+  color: #f0f0f0;
+  line-height: 1.6;
+}
+
+/* NAVIGATION */
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 50px;
+  background: #1a1a1a;
+}
+
+nav .logo {
+  font-size: 1.3em;
+  color: #b9b9b9;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #ddd;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+nav ul li a:hover {
+  color: #8bc5ff;
+}
+
+/* INTRO SECTION */
+.intro {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.intro img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #444;
+  margin-bottom: 15px;
+}
+
+.intro h1 {
+  font-size: 2rem;
+  color: #c6d8ff;
+}
+
+.intro p {
+  margin-top: 10px;
+  color: #ccc;
+  max-width: 500px;
+  margin-left: auto;
+  margin-right: auto;
+  font-size: 0.95rem;
+}
+
+.social-links {
+  margin-top: 15px;
+}
+
+.social-links a {
+  margin: 0 10px;
+  text-decoration: none;
+  color: #a9a9a9;
+  font-size: 0.9rem;
+}
+
+.social-links a:hover {
+  color: #ffffff;
+}
+
+/* SECTIONS */
+section {
+  padding: 40px 20px;
+  text-align: center;
+  max-width: 900px;
+  margin: auto;
+}
+
+.about p {
+  margin-top: 10px;
+  color: #ccc;
+}
+
+/* SKILLS & EXPERIENCE */
+.skills-exp {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.skills ul, .experience ul {
+  list-style: none;
+  margin-top: 10px;
+}
+
+.skills li, .experience li {
+  margin-bottom: 6px;
+}
+
+/* CONTACT FORM */
+.contact form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-width: 400px;
+  margin: 20px auto;
+}
+
+.contact input,
+.contact textarea {
+  background-color: #2a2a2a;
+  border: none;
+  border-radius: 6px;
+  padding: 10px;
+  color: #fff;
+}
+
+.contact input::placeholder,
+.contact textarea::placeholder {
+  color: #999;
+}
+
+.contact button {
+  background-color: #0057b8;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 10px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.contact button:hover {
+  background-color: #0073ff;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 20px;
+  color: #777;
+  font-size: 0.9rem;
+  background: #1a1a1a;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  nav {
+    flex-direction: column;
+    gap: 10px;
+  }
+  .skills-exp {
+    flex-direction: column;
+    align-items: center;
+  }
+}
